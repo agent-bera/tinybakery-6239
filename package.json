@@ -1,0 +1,13 @@
+{
+  "name": "tinybakery-6239",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A one-page site for a Nairobi bakery with a products resource (name, price) and list/create endpoints.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "pg": "^8.12.0"
+  }
+}
