@@ -71,5 +71,4 @@ start().catch(err => {
 
 module.exports = app;
 
-// Safety net added by Agent Bera: a throwing handler must not kill the app.
 process.on('unhandledRejection', (e) => { console.error('[unhandledRejection]', e && e.message); });
